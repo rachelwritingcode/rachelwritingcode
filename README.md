@@ -1,7 +1,5 @@
 ### Hi I'm Rachel 👋
 
-I'm a Developer experienced with the Python, Golang, JavaScript & Java. 
-
 - 🐝 MSc Computer Science Student @ [Georgia Institute of Technology](https://www.scs.gatech.edu/) specializing in Artificial Intelligence.
 - 📚 My graduate coursework is focused on topics of AI, Cyber Security and Human-Computer Interaction.
 - 👩🏻‍🏫 I sometimes teach technology skills, list of workshops [here](https://rachelwritingcode.github.io/workshops)
